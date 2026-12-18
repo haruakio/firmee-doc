@@ -30,6 +30,7 @@
   * [後見事件管理](fnc/func-kouken.md)
   * [債務整理タイプの事件管理](fnc/func-saimuseiri.md)
   * [破産タイプの事件管理](fnc/func-hasan.md)
+  * [交通事故の共通書式（物損の入力と過失割合シミュレーション）](fnc/traffic-accident-common-form.md)
   * [オフライン利用（アプリのインストール）](fnc/offline-pwa.md)
 * [機能紹介【企業法務版】](legal-dept/README.md)
   * [１　事件ファイル](legal-dept/fairu.md)
