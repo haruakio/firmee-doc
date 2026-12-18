@@ -28,6 +28,7 @@
   * [事務所アカウント](fnc/func-group.md)
   * [UnivaPay連携](fnc/univapay-integration.md)
   * [後見事件管理](fnc/func-kouken.md)
+  * [交通事故の治療記録と裁判所共通書式Excel出力](fnc/traffic-accident-common-form.md)
   * [債務整理タイプの事件管理](fnc/func-saimuseiri.md)
   * [破産タイプの事件管理](fnc/func-hasan.md)
   * [オフライン利用（アプリのインストール）](fnc/offline-pwa.md)
